@@ -100,4 +100,5 @@ Spotless is released under the [GNU General Public License v3.0](LICENSE).
 
 Spotless is an independent community project, not affiliated with Spotify or Sony
 Interactive Entertainment. It does not distribute Spotify packages, accounts or
-subscriptions. Use it at your own risk.
+subscriptions. Use it at your own 
+risk .
